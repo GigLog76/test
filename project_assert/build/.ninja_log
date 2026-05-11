@@ -1,0 +1,4 @@
+# ninja log v7
+4	703	8001009739217326	CMakeFiles/assert_test.dir/test_assert.cpp.obj	b74345be7d8dd7e
+14	729	8001009739326773	CMakeFiles/assert_test.dir/task.cpp.obj	2d7d599b96d9010a
+730	999	8001009746469689	assert_test.exe	aec9ce6fcc503741

@@ -1,0 +1,21 @@
+# ninja log v7
+3	211	8001241456935898	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	2f418c4f10f16f6a
+3	211	8001241456935898	C:/vscode/lab7/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-mkdir	2f418c4f10f16f6a
+6	6536	8001246534797334	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	f1f0d79bdf4701be
+6	6536	8001246534797334	C:/vscode/lab7/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-download	f1f0d79bdf4701be
+6537	6752	8001246537072717	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	3fb146ee9e2d4178
+6537	6752	8001246537072717	C:/vscode/lab7/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-update	3fb146ee9e2d4178
+6752	6956	8001246539153597	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	95b8aaa5e067a7a1
+6752	6956	8001246539153597	C:/vscode/lab7/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-patch	95b8aaa5e067a7a1
+6956	7169	8001246541205201	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	5186ebd47230ab82
+6956	7169	8001246541205201	C:/vscode/lab7/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-configure	5186ebd47230ab82
+7169	7337	8001246542925327	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	f9a95ef14bfdac5a
+7169	7337	8001246542925327	C:/vscode/lab7/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-build	f9a95ef14bfdac5a
+7338	7568	8001246545225448	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	c8b2d38d47198f1a
+7338	7568	8001246545225448	C:/vscode/lab7/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-install	c8b2d38d47198f1a
+7568	7793	8001246547418807	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	173c44931f91fce9
+7568	7793	8001246547418807	C:/vscode/lab7/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-test	173c44931f91fce9
+7794	8084	8001246550423374	CMakeFiles/googletest-populate-complete	debc067dc0b140a3
+7794	8084	8001246550423374	googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	debc067dc0b140a3
+7794	8084	8001246550423374	C:/vscode/lab7/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate-complete	debc067dc0b140a3
+7794	8084	8001246550423374	C:/vscode/lab7/build/_deps/googletest-subbuild/googletest-populate-prefix/src/googletest-populate-stamp/googletest-populate-done	debc067dc0b140a3

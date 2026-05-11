@@ -1,0 +1,19 @@
+Start testing: May 10 21:51 Томск (зима)
+----------------------------------------------------------
+Unable to find executable: C:/vscode/lab7/unittests/build/gtests/tests.exe
+1/1 Testing: all_tests
+1/1 Test: all_tests
+Command: ""
+Directory: C:/vscode/lab7/unittests/build/gtests
+"all_tests" start time: 
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"all_tests" end time: May 10 21:51 Томск (зима)
+"all_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 10 21:51 Томск (зима)

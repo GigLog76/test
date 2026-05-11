@@ -1,0 +1,3 @@
+C:/vscode/lab7/project_assert/build/CMakeFiles/assert_test.dir
+C:/vscode/lab7/project_assert/build/CMakeFiles/edit_cache.dir
+C:/vscode/lab7/project_assert/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,7 @@
+C:/vscode/lab7/project_ctests/build/CMakeFiles/task2_lib.dir
+C:/vscode/lab7/project_ctests/build/CMakeFiles/test1.dir
+C:/vscode/lab7/project_ctests/build/CMakeFiles/test2.dir
+C:/vscode/lab7/project_ctests/build/CMakeFiles/test3.dir
+C:/vscode/lab7/project_ctests/build/CMakeFiles/test.dir
+C:/vscode/lab7/project_ctests/build/CMakeFiles/edit_cache.dir
+C:/vscode/lab7/project_ctests/build/CMakeFiles/rebuild_cache.dir

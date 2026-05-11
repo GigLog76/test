@@ -1,0 +1,22 @@
+# ninja log v7
+15	880	8000924410299180	CMakeFiles/lab7.dir/main.cpp.obj	670ea84d74d7690
+881	1112	8000924418963911	lab7.exe	5dd0dcb331b5f938
+41	1032	8000954648411784	CMakeFiles/multifile.dir/task1.cpp.obj	b0e265104187bd83
+10	821	8000981075314900	CMakeFiles/multifile.dir/main.cpp.obj	a86f896e034dd141
+821	1089	8000981083430598	multifile.exe	804843589689a938
+68	3771	8001246740393814	gtests/CMakeFiles/tests.dir/__/task3.cpp.obj	eeb8ef343f497592
+49	9436	8001246740208403	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	c7c5a2ca281f4b91
+35	8035	8001276108214675	gtests/CMakeFiles/tests.dir/tests.cpp.obj	3dadc3387735b27f
+73	11017	8001246740453949	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	ff846618e9b278e6
+41	14741	8001246740136205	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	4f19c10ec207dce
+34	26589	8001246740055784	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	5aaff1e0a0d6e530
+26595	27663	8001247005670921	lib/libgtest.a	39923bfd1f4a8f6e
+27679	27971	8001247016518524	lib/libgtest_main.a	f8d7cbf04690eb8f
+27664	28014	8001247016362522	lib/libgmock.a	1e002c88dddcb491
+28014	28253	8001247019863075	lib/libgmock_main.a	ff7a536c640dac53
+842	1546	8001286317516918	gtests/tests.exe	36b405719a203544
+47	841	8001286309561681	gtests/CMakeFiles/tests.dir/__/task6.cpp.obj	6a2213fdb284e309
+53	1298	8001284092045199	gtests/CMakeFiles/tests.dir/__/task7.cpp.obj	922628c4fdacc3ba
+45	3015	8001276108321191	gtests/CMakeFiles/tests.dir/__/task4.cpp.obj	6ff57e5a60d2c5d6
+52	3046	8001276108376680	gtests/CMakeFiles/tests.dir/__/task5.cpp.obj	9b1d4fd982e310da
+59	1422	8001277216533996	gtests/CMakeFiles/tests.dir/__/task8.cpp.obj	b038ff54afe23118

@@ -1,0 +1,68 @@
+[
+{
+  "directory": "C:/vscode/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/vscode/lab7/unittests -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest/include -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\tests.cpp.obj -c C:\\vscode\\lab7\\unittests\\gtests\\tests.cpp",
+  "file": "C:/vscode/lab7/unittests/gtests/tests.cpp",
+  "output": "C:/vscode/lab7/build/gtests/CMakeFiles/tests.dir/tests.cpp.obj"
+},
+{
+  "directory": "C:/vscode/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/vscode/lab7/unittests -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest/include -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\__\\task3.cpp.obj -c C:\\vscode\\lab7\\unittests\\task3.cpp",
+  "file": "C:/vscode/lab7/unittests/task3.cpp",
+  "output": "C:/vscode/lab7/build/gtests/CMakeFiles/tests.dir/__/task3.cpp.obj"
+},
+{
+  "directory": "C:/vscode/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/vscode/lab7/unittests -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest/include -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\__\\task4.cpp.obj -c C:\\vscode\\lab7\\unittests\\task4.cpp",
+  "file": "C:/vscode/lab7/unittests/task4.cpp",
+  "output": "C:/vscode/lab7/build/gtests/CMakeFiles/tests.dir/__/task4.cpp.obj"
+},
+{
+  "directory": "C:/vscode/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/vscode/lab7/unittests -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest/include -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\__\\task5.cpp.obj -c C:\\vscode\\lab7\\unittests\\task5.cpp",
+  "file": "C:/vscode/lab7/unittests/task5.cpp",
+  "output": "C:/vscode/lab7/build/gtests/CMakeFiles/tests.dir/__/task5.cpp.obj"
+},
+{
+  "directory": "C:/vscode/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/vscode/lab7/unittests -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest/include -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\__\\task6.cpp.obj -c C:\\vscode\\lab7\\unittests\\task6.cpp",
+  "file": "C:/vscode/lab7/unittests/task6.cpp",
+  "output": "C:/vscode/lab7/build/gtests/CMakeFiles/tests.dir/__/task6.cpp.obj"
+},
+{
+  "directory": "C:/vscode/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/vscode/lab7/unittests -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest/include -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\__\\task7.cpp.obj -c C:\\vscode\\lab7\\unittests\\task7.cpp",
+  "file": "C:/vscode/lab7/unittests/task7.cpp",
+  "output": "C:/vscode/lab7/build/gtests/CMakeFiles/tests.dir/__/task7.cpp.obj"
+},
+{
+  "directory": "C:/vscode/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/vscode/lab7/unittests -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest/include -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtests\\CMakeFiles\\tests.dir\\__\\task8.cpp.obj -c C:\\vscode\\lab7\\unittests\\task8.cpp",
+  "file": "C:/vscode/lab7/unittests/task8.cpp",
+  "output": "C:/vscode/lab7/build/gtests/CMakeFiles/tests.dir/__/task8.cpp.obj"
+},
+{
+  "directory": "C:/vscode/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/vscode/lab7/build/_deps/googletest-src/googlemock/include -IC:/vscode/lab7/build/_deps/googletest-src/googlemock -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest/include -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\vscode\\lab7\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "C:/vscode/lab7/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "C:/vscode/lab7/build/_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "C:/vscode/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/vscode/lab7/build/_deps/googletest-src/googlemock/include -isystem C:/vscode/lab7/build/_deps/googletest-src/googlemock -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest/include -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\vscode\\lab7\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "C:/vscode/lab7/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "C:/vscode/lab7/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "C:/vscode/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/vscode/lab7/build/_deps/googletest-src/googletest/include -IC:/vscode/lab7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\vscode\\lab7\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "C:/vscode/lab7/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "C:/vscode/lab7/build/_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/vscode/lab7/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest/include -isystem C:/vscode/lab7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\vscode\\lab7\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "C:/vscode/lab7/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "C:/vscode/lab7/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]

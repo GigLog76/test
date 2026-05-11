@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/vscode/lab7/project_ctests/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

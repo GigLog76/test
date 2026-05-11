@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/vscode/lab7/unittests/build/_deps/googletest-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
